@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Daily Task Tracker</title>
+<link rel="manifest" href="manifest.json">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1> 🌙 Daily Task Tracker</h1>
+      <p class="subtitle">A calm, focused place for your daily to-dos</p>
+    </header>
+
+    <div class="progress-wrap">
+      <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <div class="progress-text" id="progressText">0 / 0 completed</div>
+    </div>
+
+    <form id="taskForm" class="input-area" onsubmit="return false;">
+      <input id="taskInput" type="text" placeholder="Add a task..." autocomplete="off" />
+      <input id="taskDate" type="date" />
+      <button id="addBtn" class="btn">Add</button>
+    </form>
+
+    <ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+    <footer class="foot">It is necessary to go through all the daily tasks and bring perfection to them.
+
+</footer>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
